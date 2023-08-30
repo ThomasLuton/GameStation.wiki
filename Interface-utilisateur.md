@@ -1,17 +1,15 @@
-# Interface utilisateur
-
-## Zoning
+# Zoning
 
 Lien figma
 
-## Wireframe
+# Wireframe
 
 Lien figma
 
-## Charte graphique
+# Charte graphique
 
 Police et couleurs primaires/secondaires
 
-## Maquette Statique
+# Maquette Statique
 
 Lien github pages ?
