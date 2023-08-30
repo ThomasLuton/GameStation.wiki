@@ -1,11 +1,23 @@
-# Problématique
+# Kickoff
+
+## Problématique
 
 blabla
 
-# Personae
+## Personae
 
 blabla
 
-# Solution
+## Solution
 
 blabla
+
+# Agilité
+
+blabla
+
+## MOSCOW
+
+blabla
+
+## Autre chose ?
