@@ -12,6 +12,8 @@ blabla
 
 blabla
 
+# Cas d'utilisation
+
 # Agilité
 
 blabla
