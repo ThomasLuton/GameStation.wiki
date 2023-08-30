@@ -4,7 +4,6 @@ Quick description
 
 Summary
 
-1. Project presentation ( kickoff, needs expression, personae, solution )
-2. Use case, MOSCOW, KANBAN
-3. Stack technique
-4. [Interface utilisateur](https://github.com/ThomasLuton/GameStation/wiki/Interface-utilisateur)
+1. [Gestion de projet](https://github.com/ThomasLuton/GameStation/wiki/Gestion-de-projet)
+2. Stack technique
+3. [Interface utilisateur](https://github.com/ThomasLuton/GameStation/wiki/Interface-utilisateur)
